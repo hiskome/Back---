@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<style>
+    .cont {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 90vh;
+    }
+</style>
+<body>
+<div class="cont">
+    <div>
+        {% for i in data %}
+            <div>
+                <p>{{ i }}</p>
+            </div>
+        {% endfor %}
+    </div>
+</div>
+</body>
+</html>
